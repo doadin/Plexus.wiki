@@ -19,6 +19,7 @@ By Me:
 * [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker)
 * [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth)
 * [PlexusClickSets](https://www.curseforge.com/wow/addons/plexusclicksets)
+* [PlexusBuffIcons](https://www.curseforge.com/wow/addons/plexusbufficons)
 
 
 ***
