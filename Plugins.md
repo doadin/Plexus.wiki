@@ -17,6 +17,7 @@ By Me:
 * [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth)
 * [PlexusStatusAurasExt](https://www.curseforge.com/wow/addons/plexusstatusaurasext)
 * [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker)
+* [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth)
 
 
 ***
