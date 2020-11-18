@@ -1,20 +1,20 @@
 List of Plugins for Plexus:
 
 By Me:
-* [GridStatusRaidDebuff2](https://www.curseforge.com/wow/addons/gridstatusraiddebuff-mop)
-* [GridStatusDungeonDebuff](https://www.curseforge.com/wow/addons/gridstatusdungeondebuff)
-* [GridStatusRD_BfA](https://www.curseforge.com/wow/addons/gridstatusrd_bfa)
-* [GridStatusRD_Cata](https://www.curseforge.com/wow/addons/gridstatusrd_cata)
-* [GridStatusRD_Legion](https://www.curseforge.com/wow/addons/gridstatusrd_legion)
-* [GridStatusRD_MoP](https://www.curseforge.com/wow/addons/gridstatusrd_mop)
-* [GridStatusRD_OldRaids](https://www.curseforge.com/wow/addons/gridstatusrd_oldraids)
-* [GridStatusRD_WoD](https://www.curseforge.com/wow/addons/gridstatusrd_wod)
+* [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)
+* [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/plexusstatusdungeondebuff)
+* [PlexusStatusRD_BfA](https://www.curseforge.com/wow/addons/plexusstatusrd_bfa)
+* [PlexusStatusRD_Cata](https://www.curseforge.com/wow/addons/plexusstatusrd_cata)
+* [PlexusStatusRD_Legion](https://www.curseforge.com/wow/addons/plexusstatusrd_legion)
+* [PlexusStatusRD_MoP](https://www.curseforge.com/wow/addons/plexusstatusrd_mop)
+* [PlexusStatusRD_OldRaids](https://www.curseforge.com/wow/addons/plexusstatusrd_oldraids)
+* [PlexusStatusRD_WoD](https://www.curseforge.com/wow/addons/plexusstatusrd_wod)
 
 
 
-* [GridStatusExternals](https://www.curseforge.com/wow/addons/gridstatusexternals)
-* [GridTooltip2](https://www.curseforge.com/wow/addons/gridtooltip2)
-* [PlexusGridStatusRD_SL](PlexusGridStatusRD_SL)
+* [PlexusStatusExternals](https://www.curseforge.com/wow/addons/plexusstatusexternals)
+* [PlexusTooltip](https://www.curseforge.com/wow/addons/plexustooltip)
+* [PlexusStatusRD_SL](PlexusStatusRD_SL)
 * [PlexusIndicatorsDynamic](https://www.curseforge.com/wow/addons/plexusindicatorsdynamic)
 * [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth)
 * [PlexusStatusAurasExt](https://www.curseforge.com/wow/addons/plexusstatusaurasext)
