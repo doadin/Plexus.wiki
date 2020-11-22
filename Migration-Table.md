@@ -53,3 +53,5 @@ These plugins have been integrated into Plexus and can be simply deleted(of cour
 | [GridStatusDungeonRole](https://www.curseforge.com/wow/addons/gridstatusdungeonrole) |
 | [GridStatusRaidIcons](https://www.curseforge.com/wow/addons/grid-status-raid-icons) |
 | [GridStatusTotalAbsorbs](https://www.curseforge.com/wow/addons/gridstatustotalabsorbs) |
+| [GridStatusWeakenedSoulDebuff](https://www.curseforge.com/wow/addons/grid-status-weakened-soul) |
+| [GridStatusAbsorbshields](https://www.curseforge.com/wow/addons/gridstatusabsorbshields) |
