@@ -1,7 +1,7 @@
 These plugins are all the same as before, but have been renamed and should work with plexus:
-* [PlexusStatusRaidDebuff2](https://www.curseforge.com/wow/addons/gridstatusraiddebuff-mop)
-* [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/gridstatusdungeondebuff)
-* [PlexusGridStatusRD_SL](PlexusGridStatusRD_SL)
+* [PlexusStatusRaidDebuff2](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)
+* [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/plexusstatusdungeondebuff)
+* [PlexusStatusRD_SL](https://www.curseforge.com/wow/addons/plexusstatusrdsl)
 * [PlexusStatusRD_BfA](https://www.curseforge.com/wow/addons/plexusstatusrdbfa)
 * [PlexusStatusRD_Cata](https://www.curseforge.com/wow/addons/plexusstatusrdcata)
 * [PlexusStatusRD_Legion](https://www.curseforge.com/wow/addons/plexusstatusrdlegion)
