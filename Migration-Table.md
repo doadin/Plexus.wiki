@@ -23,6 +23,7 @@ These plugins where made by another author but have been updated by me to work w
 | GridClickSets | [PlexusClickSets](https://www.curseforge.com/wow/addons/plexusclicksets) |
 | GridBuffIcons | [PlexusBuffIcons](https://www.curseforge.com/wow/addons/plexusbufficons) |
 | GridAutoSizeLayout | [PlexusAutoFrameSize](https://www.curseforge.com/wow/addons/plexusautoframesize) |
+| GridStatusExternals | [PlexusAutoFrameSize](https://www.curseforge.com/wow/addons/plexusstatusexternals) |
 
 These plugins have been integrated into Plexus and can be simply deleted(of course make a backup in case i'm wrong):
 | Name |
@@ -36,7 +37,8 @@ These plugins have been integrated into Plexus and can be simply deleted(of cour
 | [GridIndicatorCornerPlus](https://www.wowace.com/projects/14109) |
 | [GridIndicatorSideIcons](https://www.wowace.com/projects/14111) |
 | [GridIndicatorCornerIcons](https://www.wowace.com/projects/14108) |
-| [Grid_QuickHealth](https://www.wowace.com/projects/14141) ||
+| [Grid_QuickHealth](https://www.wowace.com/projects/14141) |
+| [GridStatusFastHealth](https://www.curseforge.com/wow/addons/gridstatusfasthealth) |
 | [GridStatusAFK](https://www.wowace.com/projects/14117) |
 | [GridStatusIncomingRes](https://www.wowace.com/projects/33216) |
 | [GridStatusRes](https://www.wowace.com/projects/14137) |
@@ -48,3 +50,6 @@ These plugins have been integrated into Plexus and can be simply deleted(of cour
 | [GridStatusMissingBuffs](https://www.wowace.com/projects/14131) |
 | [GridStatusReadyCheck](https://www.wowace.com/projects/14136) |
 | [GridStatusIncomingHeals](https://www.wowace.com/projects/14125) |
+| [GridStatusDungeonRole](https://www.curseforge.com/wow/addons/gridstatusdungeonrole) |
+| [GridStatusRaidIcons](https://www.curseforge.com/wow/addons/grid-status-raid-icons) |
+| [GridStatusTotalAbsorbs](https://www.curseforge.com/wow/addons/gridstatustotalabsorbs) |
