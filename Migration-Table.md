@@ -1,4 +1,4 @@
-These plugins are all the same as before and should work with plexus(note name may change in future, eg.GridStatusRaidDebuff2 > PlexusStatusRaidDebuff):
+These plugins are all the same as before, but have been renamed and should work with plexus:
 * [PlexusStatusRaidDebuff2](https://www.curseforge.com/wow/addons/gridstatusraiddebuff-mop)
 * [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/gridstatusdungeondebuff)
 * [PlexusGridStatusRD_SL](PlexusGridStatusRD_SL)
