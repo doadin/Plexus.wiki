@@ -19,7 +19,7 @@ These plugins where made by another author but have been updated by me to work w
 | GridIndicatorsDynamic | [PlexusIndicatorsDynamic](https://www.curseforge.com/wow/addons/plexusindicatorsdynamic) |
 | GridSmoothHealth | [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth) |
 | GridStatusAurasExt | [PlexusStatusAurasExt](https://www.curseforge.com/wow/addons/plexusstatusaurasext) |
-| GridStatusHealTracker | [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker) |
+| GridStatusHealTrace,GridStatusHealTracker | [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker) |
 | GridClickSets | [PlexusClickSets](https://www.curseforge.com/wow/addons/plexusclicksets) |
 | GridBuffIcons | [PlexusBuffIcons](https://www.curseforge.com/wow/addons/plexusbufficons) |
 | GridAutoSizeLayout | [PlexusAutoFrameSize](https://www.curseforge.com/wow/addons/plexusautoframesize) |
