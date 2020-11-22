@@ -25,3 +25,4 @@ List of Plugins for Plexus:
 ***
 
 Others?:
+If you would like your plugin added let me know
