@@ -22,6 +22,7 @@ These plugins where made by another author but have been updated by me to work w
 | GridStatusHealTracker | [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker) |
 | GridClickSets | [PlexusClickSets](https://www.curseforge.com/wow/addons/plexusclicksets) |
 | GridBuffIcons | [PlexusBuffIcons](https://www.curseforge.com/wow/addons/plexusbufficons) |
+| GridAutoSizeLayout | [PlexusAutoFrameSize](https://www.curseforge.com/wow/addons/plexusautoframesize) |
 
 These plugins have been integrated into Plexus and can be simply deleted(of course make a backup in case i'm wrong):
 | Name |
