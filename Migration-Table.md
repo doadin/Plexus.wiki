@@ -1,15 +1,15 @@
 These plugins are all the same as before and should work with plexus(note name may change in future, eg.GridStatusRaidDebuff2 > PlexusStatusRaidDebuff):
-* [GridStatusRaidDebuff2](https://www.curseforge.com/wow/addons/gridstatusraiddebuff-mop)
-* [GridStatusDungeonDebuff](https://www.curseforge.com/wow/addons/gridstatusdungeondebuff)
+* [PlexusStatusRaidDebuff2](https://www.curseforge.com/wow/addons/gridstatusraiddebuff-mop)
+* [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/gridstatusdungeondebuff)
 * [PlexusGridStatusRD_SL](PlexusGridStatusRD_SL)
-* [GridStatusRD_BfA](https://www.curseforge.com/wow/addons/gridstatusrd_bfa)
-* [GridStatusRD_Cata](https://www.curseforge.com/wow/addons/gridstatusrd_cata)
-* [GridStatusRD_Legion](https://www.curseforge.com/wow/addons/gridstatusrd_legion)
-* [GridStatusRD_MoP](https://www.curseforge.com/wow/addons/gridstatusrd_mop)
-* [GridStatusRD_OldRaids](https://www.curseforge.com/wow/addons/gridstatusrd_oldraids)
-* [GridStatusRD_WoD](https://www.curseforge.com/wow/addons/gridstatusrd_wod)
-* [GridStatusExternals](https://www.curseforge.com/wow/addons/gridstatusexternals)
-* [GridTooltip2](https://www.curseforge.com/wow/addons/gridtooltip2)
+* [PlexusStatusRD_BfA](https://www.curseforge.com/wow/addons/plexusstatusrdbfa)
+* [PlexusStatusRD_Cata](https://www.curseforge.com/wow/addons/plexusstatusrdcata)
+* [PlexusStatusRD_Legion](https://www.curseforge.com/wow/addons/plexusstatusrdlegion)
+* [PlexusStatusRD_MoP](https://www.curseforge.com/wow/addons/plexusstatusrdmop)
+* [PlexusStatusRD_OldRaids](https://www.curseforge.com/wow/addons/plexusstatusrdoldraids)
+* [PlexusStatusRD_WoD](https://www.curseforge.com/wow/addons/plexusstatusrdwod)
+* [PlexusStatusExternals](https://www.curseforge.com/wow/addons/plexusstatusexternals)
+* [PlexusTooltip](https://www.curseforge.com/wow/addons/plexustooltip)
 
 These plugins have been updated and are avaiable in a new location:
 
