@@ -29,7 +29,6 @@ These plugins have been integrated into Plexus and can be simply deleted(of cour
 | Name |
 | --------------- |
 | [GridIndicatorCornerIcons](https://www.curseforge.com/wow/addons/grid-indicator-corner-icons) |
-| [GridIndicatorCornerIcons](https://www.wowace.com/projects/14108) |
 | [GridIndicatorCornerPlus](https://www.wowace.com/projects/14109) |
 | [GridIndicatorExtraText](https://www.wowace.com/projects/88760) |
 | [GridIndicatorSideIcons](https://www.wowace.com/projects/14111) |
@@ -46,7 +45,6 @@ These plugins have been integrated into Plexus and can be simply deleted(of cour
 | [GridStatusMissingBuffs](https://www.wowace.com/projects/14131) |
 | [GridStatusParty](https://www.wowace.com/projects/14132) |
 | [GridStatusRaidIcons](https://www.curseforge.com/wow/addons/grid-status-raid-icons) |
-| [GridStatusRaidIcons](https://www.wowace.com/projects/14135) |
 | [GridStatusReadyCheck](https://www.wowace.com/projects/14136) |
 | [GridStatusRes](https://www.wowace.com/projects/14137) |
 | [GridStatusRole](https://www.wowace.com/projects/20965) |
