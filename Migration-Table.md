@@ -1,44 +1,46 @@
 These plugins are all the same as before, but have been renamed and should work with plexus:
-* [PlexusStatusRaidDebuff2](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)
-* [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/plexusstatusdungeondebuff)
-* [PlexusStatusRD_SL](https://www.curseforge.com/wow/addons/plexusstatusrdsl)
-* [PlexusStatusRD_BfA](https://www.curseforge.com/wow/addons/plexusstatusrdbfa)
-* [PlexusStatusRD_Cata](https://www.curseforge.com/wow/addons/plexusstatusrdcata)
-* [PlexusStatusRD_Legion](https://www.curseforge.com/wow/addons/plexusstatusrdlegion)
-* [PlexusStatusRD_MoP](https://www.curseforge.com/wow/addons/plexusstatusrdmop)
-* [PlexusStatusRD_OldRaids](https://www.curseforge.com/wow/addons/plexusstatusrdoldraids)
-* [PlexusStatusRD_WoD](https://www.curseforge.com/wow/addons/plexusstatusrdwod)
-* [PlexusStatusExternals](https://www.curseforge.com/wow/addons/plexusstatusexternals)
-* [PlexusTooltip](https://www.curseforge.com/wow/addons/plexustooltip)
+| Old Name | New |
+| --------------- | --------------- |
+| GridStatusRaidDebuff | [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)|
+| GridStatusDungeonDebuff | [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/plexusstatusdungeondebuff) |
+| GridStatusRD_BfA | [PlexusStatusRD_BfA](https://www.curseforge.com/wow/addons/plexusstatusrdbfa) |
+| GridStatusRD_Cata | [PlexusStatusRD_Cata](https://www.curseforge.com/wow/addons/plexusstatusrdcata) |
+| GridStatusRD_Legion | [PlexusStatusRD_Legion](https://www.curseforge.com/wow/addons/plexusstatusrdlegion) |
+| GridStatusRD_MoP | [PlexusStatusRD_MoP](https://www.curseforge.com/wow/addons/plexusstatusrdmop) |
+| GridStatusRD_WoD | [PlexusStatusRD_WoD](https://www.curseforge.com/wow/addons/plexusstatusrdwod) |
+| PlexusGridStatusRD_SL | [PlexusStatusRD_SL](https://www.curseforge.com/wow/addons/plexusstatusrdsl) |
 
-These plugins have been updated and are avaiable in a new location:
+These plugins where made by another author but have been updated by me to work with plexus and are avaiable in a new location:
+| Old Name | New |
+| --------------- | --------------- |
+| GridIndicatorsDynamic | [PlexusIndicatorsDynamic](https://www.curseforge.com/wow/addons/plexusindicatorsdynamic) |
+| GridSmoothHealth | [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth) |
+| GridStatusAurasExt | [PlexusStatusAurasExt](https://www.curseforge.com/wow/addons/plexusstatusaurasext) |
+| GridStatusHealTracker | [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker) |
+| GridClickSets | [PlexusClickSets](https://www.curseforge.com/wow/addons/plexusclicksets) |
+| GridBuffIcons | [PlexusBuffIcons](https://www.curseforge.com/wow/addons/plexusbufficons) |
 
-* GridIndicatorsDynamic > [PlexusIndicatorsDynamic](https://www.curseforge.com/wow/addons/plexusindicatorsdynamic)
-* GridSmoothHealth > [PlexusSmoothHealth](https://www.curseforge.com/wow/addons/plexussmoothhealth)
-* GridStatusAurasExt > [PlexusStatusAurasExt](https://www.curseforge.com/wow/addons/plexusstatusaurasext)
-* GridStatusHealTracker > [PlexusStatusHealTracker](https://www.curseforge.com/wow/addons/plexusstatushealtracker)
-* GridClickSets > [PlexusClickSets](https://www.curseforge.com/wow/addons/plexusclicksets)
-* GridBuffIcons > [PlexusBuffIcons](https://www.curseforge.com/wow/addons/plexusbufficons)
-
-These plugins have been integrated into Plexus:
-* [GridManaBars](https://www.curseforge.com/wow/addons/grid-mana-bars)
-* [GridIndicatorCornerIcons](https://www.curseforge.com/wow/addons/grid-indicator-corner-icons)
-* [GridStatusRole](https://www.wowace.com/projects/20965)
-* [GridSideIndicators](https://www.wowace.com/projects/14116)
-* [GridIndicatorExtraText](https://www.wowace.com/projects/88760)
-* [GridIndicatorSidePlus](https://www.wowace.com/projects/25789)
-* [GridIndicatorCornerPlus](https://www.wowace.com/projects/14109)
-* [GridIndicatorSideIcons](https://www.wowace.com/projects/14111)
-* [GridIndicatorCornerIcons](https://www.wowace.com/projects/14108)
-* [Grid_QuickHealth](https://www.wowace.com/projects/14141)
-* [GridStatusAFK](https://www.wowace.com/projects/14117)
-* [GridStatusIncomingRes](https://www.wowace.com/projects/33216)
-* [GridStatusRes](https://www.wowace.com/projects/14137)
-* [GridStatusParty](https://www.wowace.com/projects/14132)
-* [GridStatusRaidIcons](https://www.wowace.com/projects/14135)
-* [GridStatusThreat](https://www.wowace.com/projects/14140)
-* [GridStatusHostileUnit](https://www.wowace.com/projects/14122)
-* [GridStatusSelf](https://www.wowace.com/projects/18415)
-* [GridStatusMissingBuffs](https://www.wowace.com/projects/14131)
-* [GridStatusReadyCheck](https://www.wowace.com/projects/14136)
-* [GridStatusIncomingHeals](https://www.wowace.com/projects/14125)
+These plugins have been integrated into Plexus and can be simply deleted:
+| Name |
+| --------------- |
+| [GridManaBars](https://www.curseforge.com/wow/addons/grid-mana-bars) |
+| [GridIndicatorCornerIcons](https://www.curseforge.com/wow/addons/grid-indicator-corner-icons) |
+| [GridStatusRole](https://www.wowace.com/projects/20965) |
+| [GridSideIndicators](https://www.wowace.com/projects/14116) |
+| [GridIndicatorExtraText](https://www.wowace.com/projects/88760) |
+| [GridIndicatorSidePlus](https://www.wowace.com/projects/25789) |
+| [GridIndicatorCornerPlus](https://www.wowace.com/projects/14109) |
+| [GridIndicatorSideIcons](https://www.wowace.com/projects/14111) |
+| [GridIndicatorCornerIcons](https://www.wowace.com/projects/14108) |
+| [Grid_QuickHealth](https://www.wowace.com/projects/14141) ||
+| [GridStatusAFK](https://www.wowace.com/projects/14117) |
+| [GridStatusIncomingRes](https://www.wowace.com/projects/33216) |
+| [GridStatusRes](https://www.wowace.com/projects/14137) |
+| [GridStatusParty](https://www.wowace.com/projects/14132) |
+| [GridStatusRaidIcons](https://www.wowace.com/projects/14135) |
+| [GridStatusThreat](https://www.wowace.com/projects/14140) |
+| [GridStatusHostileUnit](https://www.wowace.com/projects/14122) |
+| [GridStatusSelf](https://www.wowace.com/projects/18415) |
+| [GridStatusMissingBuffs](https://www.wowace.com/projects/14131) |
+| [GridStatusReadyCheck](https://www.wowace.com/projects/14136) |
+| [GridStatusIncomingHeals](https://www.wowace.com/projects/14125) |
