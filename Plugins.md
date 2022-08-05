@@ -1,6 +1,6 @@
 List of Plugins for Plexus:
 
-| Plugin | Author | Retail | Classic | Notes |
+| Plugin | Author | Retail | Classic | BCC | Wrath | Notes |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 | [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)| Doadin,bstassart,mikeclueby4 | :heavy_check_mark: | :heavy_check_mark: |  Enables showing debuffs from boss encounters | 
 | [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/plexusstatusdungeondebuff) | Doadin | :heavy_check_mark: |  |  | 
