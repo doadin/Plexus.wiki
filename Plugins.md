@@ -4,6 +4,7 @@ List of Plugins for Plexus:
 | --------------- | --------------- | --------------- | --------------- | --------------- |  --------------- |  --------------- |
 | [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)| Doadin,bstassart,mikeclueby4 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  Enables showing debuffs from boss encounters | 
 | [PlexusStatusDungeonDebuff](https://www.curseforge.com/wow/addons/plexusstatusdungeondebuff) | Doadin | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | |
+| [PlexusStatusRD_DF](https://www.curseforge.com/wow/addons/plexusstatusrd_df) | Doadin | :heavy_check_mark: | | |  |  Requires: [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)| 
 | [PlexusStatusRD_SL](https://www.curseforge.com/wow/addons/plexusstatusrdsl) | Doadin | :heavy_check_mark: | | |  |  Requires: [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)| 
 | [PlexusStatusRD_BfA](https://www.curseforge.com/wow/addons/plexusstatusrdbfa) | Doadin | :heavy_check_mark: | | |  |  Requires: [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)| 
 | [PlexusStatusRD_Cata](https://www.curseforge.com/wow/addons/plexusstatusrdcata) | Doadin,bstassart | :heavy_check_mark: | | |  |  Requires: [PlexusStatusRaidDebuff](https://www.curseforge.com/wow/addons/plexusstatusraiddebuff)| 
